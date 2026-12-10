@@ -1,47 +1,33 @@
 # Registro-de-Notas-Examen-Final
 # Registro de Calificaciones
 
-**Registro de calificaciones**
-
 - **Estudiante:** Fausto Junior Moreno Santana
 - **Matrícula:** 2025-1582
 
 ## Descripción
 
-El docente escribe la matrícula, el nombre y las tres notas del estudiante. Al registrar, la aplicación valida los datos con `ErrorProvider`, muestra el promedio y el estado, y actualiza los contadores del curso. Con **Resumen** se ven los aprobados, los reprobados, el promedio del curso y el promedio mayor.
+Un docente necesita calcular el promedio de cada estudiante a partir de tres notas y llevar el resumen del curso. Desarrolle en un solo formulario (frmNotas) una aplicacion con ErrorProvider y MessageBox
 
-## Reglas
+## Datos de entrada
 
-- **Promedio** = (nota 1 + nota 2 + nota 3) / 3
-- Se **aprueba** con 70 o más; con menos de 70, **reprobado**.
+| Dato | Control | Validación |
+|------|---------|------------|
+| Matrícula | `txtMatricula` | No puede estar vacía |
+| Nombre | `txtNombre` | No puede estar vacío ni tener números o símbolos |
+| Nota 1, Nota 2, Nota 3 | `txtNota1`, `txtNota2`, `txtNota3` | Número entre 0 y 100 |
 
+## Proceso
 
+1. **Validar** los datos de entrada. Si alguno es inválido, se marca con `ErrorProvider` y se muestra un mensaje de **Error**.
+2. **Calcular el promedio:** (nota 1 + nota 2 + nota 3) / 3.
+3. **Determinar el estado:** 70 o más → Aprobado; menos de 70 → Reprobado (con mensaje de **Warning**).
+4. **Actualizar contadores y acumuladores:** estudiantes, aprobados, reprobados, suma de promedios y promedio mayor.
+5. **Resumen:** promedio del curso = suma de promedios / cantidad de estudiantes. Si no hay estudiantes, se muestra un **Warning**.
 
-## Contadores y acumuladores
+## Salida
 
-Variables a nivel de formulario: `estudiantes`, `aprobados`, `reprobados`, `sumaPromedios` y `promedioMayor`.
-
-
-
-## Validaciones con ErrorProvider
-
-| Campo | Muestra error si |
-|-------|------------------|
-| `txtMatricula` | Está vacío |
-| `txtNombre` | Está vacío o contiene números o símbolos |
-| `txtNota1`, `txtNota2`, `txtNota3` | No es un número entre 0 y 100 |
-
-## Mensajes de alerta (MessageBox)
-
-| Tipo | Cuándo aparece |
-|------|----------------|
-| **Error** | Hay campos inválidos. |
-| **Warning** | Se pide el resumen sin estudiantes, o se registra un promedio menor de 70. |
-| **Question (Sí/No)** | Al pulsar Salir. |
-| **Information** | Resumen del curso. |
+- `lblResultado`: promedio y estado del estudiante registrado.
+- `lblResumen` y mensaje de **Information**: aprobados, reprobados, promedio del curso y promedio mayor.
 
 
-
-
- Capturas
 
