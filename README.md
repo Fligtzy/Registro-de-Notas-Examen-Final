@@ -1,5 +1,4 @@
 # Registro-de-Notas-Examen-Final
-# Registro de Calificaciones
 
 - **Estudiante:** Fausto Junior Moreno Santana
 - **Matrícula:** 2025-1582
@@ -28,6 +27,20 @@ Un docente necesita calcular el promedio de cada estudiante a partir de tres not
 
 - `lblResultado`: promedio y estado del estudiante registrado.
 - `lblResumen` y mensaje de **Information**: aprobados, reprobados, promedio del curso y promedio mayor.
+
+## Capturas
+<img width="802" height="382" alt="image" src="https://github.com/user-attachments/assets/b5fd564b-0258-4e95-96ce-df663673b7b2" />
+<img width="801" height="385" alt="image" src="https://github.com/user-attachments/assets/d7f803f8-fc25-41ce-9342-09d18bf8ed89" />
+<img width="800" height="383" alt="image" src="https://github.com/user-attachments/assets/e9eb7cb9-696d-476c-aab0-fb63d5322848" />
+<img width="802" height="378" alt="image" src="https://github.com/user-attachments/assets/98468276-fc36-43e2-b80a-8270ab5cd4b4" />
+<img width="802" height="381" alt="image" src="https://github.com/user-attachments/assets/ef56d651-5645-4657-b195-be1d72723473" />
+
+## Profe Gracias por todo aprendi mucho con usted
+
+
+
+
+
 
 
 
